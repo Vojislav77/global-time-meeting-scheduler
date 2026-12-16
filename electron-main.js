@@ -1,4 +1,4 @@
-const { app, BrowserWindow, nativeImage } = require('electron');
+const { app, BrowserWindow, nativeImage, shell } = require('electron');
 const path = require('path');
 const fs = require('fs');
 const os = require('os');
@@ -18,9 +18,7 @@ function resizePng(src, dest, size) {
 const APP_ID = 'global-time-meeting-scheduler';
 const ICON_SIZES = [16, 24, 32, 48, 64, 128, 256, 512];
 
-const iconPath = app.isPackaged
-  ? path.join(process.resourcesPath, 'logo.png')
-  : path.join(__dirname, 'logo.png');
+const iconPath = path.join(__dirname, process.platform === 'win32' ? 'icons/icon.ico' : 'logo.png');
 
 const icon = nativeImage.createFromPath(iconPath);
 
@@ -73,7 +71,7 @@ function ensureDesktopIntegration() {
 function createWindow() {
   const win = new BrowserWindow({
     width: 1200,
-    height: 1195,
+    height: 860,
     minWidth: 800,
     minHeight: 600,
     icon: icon,
@@ -86,6 +84,12 @@ function createWindow() {
 
   win.setIcon(icon);
   win.setMenuBarVisibility(false);
+  win.webContents.setWindowOpenHandler(({ url }) => {
+    if (url.startsWith('http://') || url.startsWith('https://') || url.startsWith('mailto:')) {
+      shell.openExternal(url);
+    }
+    return { action: 'deny' };
+  });
   win.loadFile('index.html');
 }
 

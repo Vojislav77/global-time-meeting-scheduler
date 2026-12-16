@@ -1,12 +1,15 @@
 {
   "name": "global-time-meeting-scheduler",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "author": "Vojislav Korać",
   "description": "Real-time world clocks & business hour overlap calculator",
   "main": "electron-main.js",
   "desktopName": "global-time-meeting-scheduler",
   "scripts": {
     "start": "electron .",
-    "build": "electron-builder --linux AppImage"
+    "build": "electron-builder",
+    "build:linux": "electron-builder --linux AppImage",
+    "build:win": "electron-builder --win portable"
   },
   "build": {
     "appId": "com.globaltime.scheduler",
@@ -24,8 +27,24 @@
       "icons/**/*",
       "privacy.html",
       "terms.html",
+      "manifest.json",
       "service-worker.js"
     ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "icons/icon.ico",
+      "artifactName": "${productName}-${version}-win-portable.${ext}"
+    },
+    "portable": {
+      "splashImage": null
+    },
     "linux": {
       "target": "AppImage",
       "icon": "logo.png",

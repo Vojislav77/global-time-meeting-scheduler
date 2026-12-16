@@ -4,15 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Global Time & Meeting Scheduler</title>
-    <meta name="description" content="Free, privacy-first world clock and meeting scheduler. Find the best meeting times across time zones with real-time clocks for 200+ cities, business hour overlap calculator, and calendar integration.">
+    <meta name="description" content="Free, privacy-first world clock and meeting scheduler. Find the best meeting times across time zones with real-time clocks for 220+ cities, business hour overlap calculator, and calendar integration.">
     <meta property="og:title" content="Global Time & Meeting Scheduler">
-    <meta property="og:description" content="Real-time world clocks & business hour overlap calculator for 200+ cities. Find the perfect meeting time across time zones.">
+    <meta property="og:description" content="Real-time world clocks & business hour overlap calculator for 220+ cities. Find the perfect meeting time across time zones.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="logo.png">
     <meta property="og:url" content="https://vojislav77.github.io/global-time-meeting-scheduler/">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Global Time & Meeting Scheduler">
-    <meta name="twitter:description" content="Real-time world clocks & business hour overlap calculator for 200+ cities.">
+    <meta name="twitter:description" content="Real-time world clocks & business hour overlap calculator for 220+ cities.">
     <meta name="twitter:image" content="logo.png">
     <link rel="icon" type="image/png" href="logo.png">
     <meta name="theme-color" content="#2b59c3">
@@ -46,7 +46,7 @@
         <a href="#notes">Notes</a>
         <a href="terms.html">Terms</a>
         <a href="privacy.html">Privacy</a>
-        <a href="mailto:vojislavkorac@gmail.com?subject=Feedback">✉️ Report Issue</a>
+        <a href="https://github.com/Vojislav77/global-time-meeting-scheduler/issues" target="_blank" rel="noopener">🐛 Report Issue</a>
     </nav>
 
     <div class="main">
@@ -57,7 +57,7 @@
             </div>
             <div class="card" style="padding: 16px;">
                 <button id="toggleCities" class="toggle-btn" aria-expanded="false" aria-controls="citySelector">
-                    <span>🌍 Manage Cities (300+ available)</span>
+                    <span>🌍 Manage Cities (220+ available)</span>
                     <span class="arrow" aria-hidden="true">▼</span>
                 </button>
                 <div id="citySelector" class="collapsible" role="region" aria-label="City selection">
@@ -156,7 +156,7 @@
     </div>
 
     <footer class="footer">
-        &copy; 2026 Global Time Tracker. <a href="terms.html">Terms</a> | <a href="privacy.html">Privacy</a> | <a href="mailto:vojislavkorac@gmail.com?subject=Feedback">✉️ Report Issue</a>
+        &copy; 2026 Global Time &amp; Meeting Scheduler. <a href="terms.html">Terms</a> | <a href="privacy.html">Privacy</a> | <a href="https://github.com/Vojislav77/global-time-meeting-scheduler/issues" target="_blank" rel="noopener">🐛 Report Issue</a>
     </footer>
 
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
@@ -166,9 +166,8 @@
             <h3 id="supportModalTitle">☕ Support This Project</h3>
             <p>Free, private, and runs entirely in your browser. If it saves you time, consider supporting!</p>
             <div class="support-links">
-                <a href="https://ko-fi.com/yourusername" target="_blank" rel="noopener" class="support-link">☕ Ko-fi</a>
-                <a href="https://www.buymeacoffee.com/yourusername" target="_blank" rel="noopener" class="support-link">🧋 Buy Me a Coffee</a>
-                <a href="https://github.com/sponsors/yourusername" target="_blank" rel="noopener" class="support-link">💻 GitHub Sponsors</a>
+                <a href="https://github.com/Vojislav77/global-time-meeting-scheduler" target="_blank" rel="noopener" class="support-link">⭐ Star on GitHub</a>
+                <a href="https://github.com/Vojislav77/global-time-meeting-scheduler/issues" target="_blank" rel="noopener" class="support-link">💡 Suggest a Feature</a>
             </div>
             <button class="btn" onclick="closeSupport()" aria-label="Close support dialog">Close</button>
         </div>
@@ -177,6 +176,7 @@
     <div class="modal-overlay" id="qrModal" role="dialog" aria-labelledby="qrModalTitle" aria-modal="true">
         <div class="modal">
             <h3 id="qrModalTitle">📱 Scan to Share</h3>
+            <div id="qrContainer" class="qr-container" style="display:none;"></div>
             <img id="qrImage" alt="QR Code" class="modal-img" style="display:none;">
             <p style="font-size:12px;color:var(--text-light);" id="qrStatus">Scan to open this dashboard</p>
             <button class="btn" onclick="closeQR()" aria-label="Close QR code dialog">Close</button>

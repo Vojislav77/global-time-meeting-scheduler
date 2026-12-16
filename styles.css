@@ -16,7 +16,7 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body, body * { cursor: default; }
-input, textarea, select, button, .input, .select, .btn, .toggle-btn, .checkbox-item, .tab, .tool-btn, .cal-btn, .aff-card, .header-btn, .nav a, .footer a { cursor: pointer; }
+input, textarea, select, button, .input, .select, .btn, .toggle-btn, .checkbox-item, .tab, .tool-btn, .cal-btn, .header-btn, .nav a, .footer a { cursor: pointer; }
 [contenteditable], .notes-area, .input, textarea { cursor: text !important; }
 body {
     font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
@@ -177,7 +177,6 @@ body {
 .tips-list { padding-left: 20px; }
 .tips-list li { font-size: 14px; color: var(--text-light); margin-bottom: 6px; line-height: 1.5; }
 .tips-list strong { color: var(--text); }
-.disclosure { font-size: 11px; color: var(--text-light); font-style: italic; margin-top: 12px; }
 .footer {
     background: var(--footer-bg); color: rgba(255,255,255,0.5); text-align: center;
     padding: 20px; font-size: 13px;
@@ -196,7 +195,9 @@ body {
 }
 .modal h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
 .modal p { font-size: 13px; color: var(--text-light); margin-bottom: 16px; }
-.modal-img { border-radius: 8px; margin: 12px 0; background: var(--bg); padding: 10px; max-width: 100%; }
+.modal-img { border-radius: 8px; margin: 12px 0; background: #fff; padding: 10px; max-width: 100%; }
+.qr-container { display: flex; justify-content: center; align-items: center; margin: 12px auto; padding: 12px; background: #fff; border-radius: 8px; width: fit-content; }
+.qr-container img, .qr-container canvas { display: block; max-width: 100%; height: auto; }
 .support-links { display: flex; flex-direction: column; gap: 8px; margin: 16px 0; }
 .support-link {
     padding: 10px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px;

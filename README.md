@@ -3,14 +3,14 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![PWA](https://img.shields.io/badge/PWA-Enabled-green)](https://web.dev/progressive-web-apps/)
 
-A powerful, privacy-first **Progressive Web App (PWA)** for coordinating meetings across time zones. Features real-time world clocks, intelligent business hour overlap detection, calendar integration, and collaborative notes—all running locally in your browser. Also available as a **Linux desktop AppImage**.
+A powerful, privacy-first **Progressive Web App (PWA)** for coordinating meetings across time zones. Features real-time world clocks, intelligent business hour overlap detection, calendar integration, and local notes—all running locally in your browser. Also available as a **Windows 11 portable `.exe`** and a **Linux desktop AppImage**.
 
-<img width="1681" height="1949" alt="gtms" src="https://github.com/user-attachments/assets/5f578c11-6bc5-45a1-b8b5-fc75be9e24e6" />
+![Global Time & Meeting Scheduler](screenshot.png)
 
 ## Features
 
 ### Real-Time World Clocks
-- **300+ cities** across all continents
+- **220+ cities** across all continents
 - Live updates with second-by-second precision
 - 12-hour / 24-hour format toggle
 - Automatic Daylight Saving Time (DST) adjustments
@@ -43,6 +43,12 @@ A powerful, privacy-first **Progressive Web App (PWA)** for coordinating meeting
 - **Privacy-first** - no analytics, no tracking, no servers
 - **SEO optimized** - meta descriptions, Open Graph, and Twitter Card tags
 
+### Windows 11 Desktop (Portable EXE)
+- Single standalone portable `.exe` — no installer or admin rights required
+- Runs directly from any folder or USB drive
+- Native Windows 11 rounded app icon and taskbar integration
+- External calendar and GitHub links open in your default browser
+
 ### Linux Desktop (AppImage)
 - Standalone AppImage for any Linux distribution
 - Proper Plasma/KDE integration with titlebar and taskbar icons
@@ -66,11 +72,11 @@ global-time-meeting-scheduler/
   index.html              # Main HTML structure
   styles.css              # All CSS styles
   app.js                  # Application logic
-  cities.js               # City/timezone data (300+ cities)
+  cities.js               # City/timezone data (227 cities)
   service-worker.js       # PWA offline caching
   manifest.json           # PWA manifest
-  logo.png                # App logo (512x512)
-  icons/                  # PWA icons (192x192, 512x512)
+  logo.png                # App logo (512x512 rounded PNG)
+  icons/                  # PWA & Windows icons (192x192, 512x512, icon.ico)
   terms.html              # Terms of service
   privacy.html            # Privacy policy
   LICENSE                 # MIT license
@@ -95,9 +101,22 @@ global-time-meeting-scheduler/
 1. Push to your GitHub repository
 2. Go to **Settings > Pages**
 3. Set source to **Deploy from branch** > `main`
-4. Your app will be live at `https://yourusername.github.io/global-time-meeting-scheduler/`
+4. Your app will be live at `https://<your-username>.github.io/global-time-meeting-scheduler/`
 
-### Option 3: Build Linux AppImage
+### Option 3: Build Windows 11 Portable EXE
+1. **Install Node.js** (v18+)
+2. **Clone and build**
+   ```powershell
+   git clone https://github.com/Vojislav77/global-time-meeting-scheduler.git
+   cd global-time-meeting-scheduler
+   npm install
+   npm run build:win
+   ```
+3. **Run the Portable EXE**
+   - Double-click `dist\Global Time and Meeting Scheduler-1.1.0-win-portable.exe`
+   - No installation required — move it anywhere and run directly
+
+### Option 4: Build Linux AppImage
 1. **Install Node.js** (v18+)
    ```bash
    # Fedora
@@ -105,15 +124,15 @@ global-time-meeting-scheduler/
    ```
 2. **Clone and build**
    ```bash
-   git clone https://github.com/vojislav77/global-time-meeting-scheduler.git
+   git clone https://github.com/Vojislav77/global-time-meeting-scheduler.git
    cd global-time-meeting-scheduler
    npm install
-   npm run build
+   npm run build:linux
    ```
 3. **Run the AppImage**
    ```bash
-   chmod +x "dist/Global Time and Meeting Scheduler-1.0.0.AppImage"
-   ./dist/Global\ Time\ and\ Meeting\ Scheduler-1.0.0.AppImage
+   chmod +x "dist/Global Time and Meeting Scheduler-1.1.0.AppImage"
+   ./dist/Global\ Time\ and\ Meeting\ Scheduler-1.1.0.AppImage
    ```
 
 **Requirements for building:**
@@ -153,10 +172,9 @@ Contributions are welcome! Feel free to open issues or submit pull requests.
 
 ## Support
 
-If this tool saves you time, consider supporting the project:
-- [Ko-fi](https://ko-fi.com/yourusername)
-- [Buy Me a Coffee](https://www.buymeacoffee.com/yourusername)
-- [GitHub Sponsors](https://github.com/sponsors/yourusername)
+If this tool saves you time, you can support the project by:
+- Starring the repository on [GitHub](https://github.com/Vojislav77/global-time-meeting-scheduler)
+- Reporting bugs or suggesting features via [GitHub Issues](https://github.com/Vojislav77/global-time-meeting-scheduler/issues)
 
 ---
 
