@@ -90,7 +90,7 @@ global-time-meeting-scheduler/
 ### Option 1: Run Locally (Browser)
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/vojislav77/global-time-meeting-scheduler.git
+   git clone https://github.com/Vojislav77/global-time-meeting-scheduler.git
    cd global-time-meeting-scheduler
    ```
 2. **Open in browser**
